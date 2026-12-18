@@ -1,0 +1,25 @@
+name: Compile
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        fqbn: [arduino:avr:uno, arduino:avr:nano]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/compile-sketches@v1
+        with:
+          fqbn: ${{ matrix.fqbn }}
+          sketch-paths: |
+            - additional_display
+          libraries: |
+            - name: CAN
+            - name: OBD2
+            - name: Adafruit GFX Library
+            - name: Adafruit SSD1351 library
+          enable-deltas-report: false
