@@ -1,5 +1,5 @@
 // Roboto Mono Light 16 for Adafruit GFX, made with http://oleddisplay.squix.ch/
-// Font: Roboto Mono by Christian Robertson, Apache License 2.0.
+// Font: Roboto Mono by Christian Robertson, Apache License 2.0 (see LICENSES/Apache-2.0-RobotoMono.txt).
 #pragma once
 #include <Adafruit_GFX.h>
 

@@ -143,9 +143,12 @@ tools/preview.py                draws a preview of the screen layout
 
 * [arduino-CAN and arduino-OBD2](https://github.com/sandeepmistry/arduino-OBD2) by Sandeep Mistry (MIT)
 * [Adafruit GFX and SSD1351](https://github.com/adafruit/Adafruit-SSD1351-library) libraries by Adafruit (BSD)
-* Roboto Mono font by Christian Robertson (Apache 2.0), converted with [oleddisplay.squix.ch](http://oleddisplay.squix.ch/)
+* Roboto Mono font by Christian Robertson, Apache License 2.0 (copy in [`LICENSES/`](LICENSES/Apache-2.0-RobotoMono.txt); newer releases of the font use the SIL Open Font License), converted to a bitmap with [oleddisplay.squix.ch](http://oleddisplay.squix.ch/)
 * Logo converted with the [Marlin bitmap converter](https://marlinfw.org/tools/u8glib/converter.html)
 
 ## Licence
+
+Mazda and the Mazda logo are trademarks of Mazda Motor Corporation. This hobby project is not affiliated with or endorsed by Mazda; the logo is only shown as a start-up screen on your own car.
+
 
 [MIT](LICENSE). This is a hobby project: double-check readings against the car's own gauges and use it at your own risk.
