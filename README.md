@@ -3,11 +3,6 @@
 A small 1.5" colour OLED gauge for the **Mazda RX-8** (and most cars with a CAN bus): an Arduino reads live engine data over OBD2 and shows 8 values at once, turning a value red when it leaves the safe range.
 
 <p align="center">
-  <img src="https://i.imgur.com/dx6H3Ve.jpg" alt="The display mounted in a Mazda RX-8" width="48%">
-  <img src="https://i.imgur.com/XybtggI.jpg" alt="The display close up" width="48%">
-</p>
-
-<p align="center">
   <img src="docs/preview.png" alt="Screen layout preview" width="256"><br>
   <sub>Screen layout (drawn by <code>tools/preview.py</code> with the sketch's font and positions)</sub>
 </p>
